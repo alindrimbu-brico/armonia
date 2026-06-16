@@ -1,0 +1,366 @@
+{
+  "brand": {
+    "title_ro": "ARMONIA",
+    "title_en": "HARMONY",
+    "subtitle_ro": "Scrisori despre cea mai bună formă a ta",
+    "subtitle_en": "Letters on Becoming Your Finest Self",
+    "tagline_ro": "Soluții filozofice pentru viața de zi cu zi",
+    "tagline_en": "Philosophical solutions for everyday life",
+    "author": "Alin-Dragoș",
+    "imprint_ro": "FOCUL CARE CUNOAȘTE",
+    "imprint_en": "THE FIRE THAT KNOWS",
+    "epigraph_ro": "Nu te naști în armonie. Te așezi în ea, zi după zi, ca apa care-și găsește, în cele din urmă, nivelul.",
+    "epigraph_en": "No one is born into harmony. We settle into it, day after day, the way water finds, in the end, its level."
+  },
+  "books": [
+    {
+      "i": 1,
+      "name_ro": "Temelia",
+      "name_en": "The Foundation"
+    },
+    {
+      "i": 2,
+      "name_ro": "Stăpânirea",
+      "name_en": "Mastery"
+    },
+    {
+      "i": 3,
+      "name_ro": "Armonia",
+      "name_en": "Harmony"
+    }
+  ],
+  "letters": [
+    {
+      "n": "I",
+      "book": 1,
+      "book_ro": "Temelia",
+      "book_en": "The Foundation",
+      "title_ro": "Despre întoarcerea la tine",
+      "title_en": "On Returning to Yourself",
+      "maxim_ro": "Cel care se are pe sine nu a pierdut nimic.",
+      "maxim_en": "He who possesses himself has lost nothing.",
+      "practice_ro": "Petrece zece minute fără ecran, fără vorbă, fără țintă. Stai cu tine ca și cum ai sta cu un prieten pe care nu l-ai mai văzut demult. Nu rezolva nimic. Doar fii de față.",
+      "practice_en": "Spend ten minutes with no screen, no speech, no aim. Sit with yourself as you would with a friend you have not seen in a long while. Solve nothing. Only be present."
+    },
+    {
+      "n": "II",
+      "book": 1,
+      "book_ro": "Temelia",
+      "book_en": "The Foundation",
+      "title_ro": "Despre timp și cât de prost îl risipim",
+      "title_en": "On Time, and How Poorly We Spend It",
+      "maxim_ro": "Nu avem prea puțin timp — pierdem prea mult.",
+      "maxim_en": "We are not given too little time — we waste too much.",
+      "practice_ro": "Diseară, scrie pe o hârtie cele trei lucruri care ți-au mâncat cel mai mult timp azi. Întreabă-te cinstit pentru fiecare: «A meritat o bucată din viața mea?»",
+      "practice_en": "Tonight, write down the three things that ate the most of your time today. Ask honestly of each: “Was it worth a piece of my life?”"
+    },
+    {
+      "n": "III",
+      "book": 1,
+      "book_ro": "Temelia",
+      "book_en": "The Foundation",
+      "title_ro": "Despre clipa de față",
+      "title_en": "On the Present Moment",
+      "maxim_ro": "Tot ce ai sigur este clipa pe care o ții acum în mâini.",
+      "maxim_en": "All you truly hold is the moment now in your hands.",
+      "practice_ro": "Alege o treabă obișnuită de azi — o masă, un drum, o spălare de vase. Fă-o cu toată atenția, ca și cum ar fi singurul lucru din lume. Vei vedea cât de plină e o clipă pe care o locuiești cu adevărat.",
+      "practice_en": "Choose one ordinary task today — a meal, a walk, the washing of dishes. Do it with your whole attention, as if it were the only thing in the world. You will see how full a moment becomes when you truly inhabit it."
+    },
+    {
+      "n": "IV",
+      "book": 1,
+      "book_ro": "Temelia",
+      "book_en": "The Foundation",
+      "title_ro": "Despre ce stă în puterea ta",
+      "title_en": "On What Lies Within Your Power",
+      "maxim_ro": "Liber e cel care nu mai vrea ce nu-i stă în putere.",
+      "maxim_en": "Free is the one who no longer wants what is not his to command.",
+      "practice_ro": "Când te prinde azi neliniștea, oprește-te și întreabă: «Stă în puterea mea?» Dacă da, fă ceva. Dacă nu, lasă din mână. Repetă de câte ori e nevoie. E un mușchi care se întărește.",
+      "practice_en": "When unrest takes hold of you today, stop and ask: “Is this within my power?” If it is, do something. If it is not, let it fall from your hands. Repeat as often as needed. It is a muscle, and it strengthens."
+    },
+    {
+      "n": "V",
+      "book": 1,
+      "book_ro": "Temelia",
+      "book_en": "The Foundation",
+      "title_ro": "Despre obiceiurile mici",
+      "title_en": "On Small Habits",
+      "maxim_ro": "Nu faptele mari te schimbă, ci cele mici, repetate.",
+      "maxim_en": "It is not great deeds that change you, but small ones, repeated.",
+      "practice_ro": "Hotărăște un obicei mic și ține-l azi: un pahar de apă dimineața, zece minute de mers, o pagină citită. Mâine, același. Nu mări. Doar nu rupe lanțul.",
+      "practice_en": "Settle on one small habit and keep it today: a glass of water at dawn, ten minutes of walking, a single page read. Tomorrow, the same. Do not enlarge it. Only do not break the chain."
+    },
+    {
+      "n": "VI",
+      "book": 1,
+      "book_ro": "Temelia",
+      "book_en": "The Foundation",
+      "title_ro": "Despre liniștea de dimineață",
+      "title_en": "On the Stillness of Morning",
+      "maxim_ro": "Cine își stăpânește dimineața nu mai e robul zilei.",
+      "maxim_en": "He who masters his morning is no longer the servant of his day.",
+      "practice_ro": "Mâine, înainte de orice ecran, dă-ți cinci minute. Respiră. Hotărăște un singur lucru care contează azi. Apoi pornește ziua de la tine, nu de la valul care te cheamă.",
+      "practice_en": "Tomorrow, before any screen, give yourself five minutes. Breathe. Decide the one thing that matters today. Then begin the day from yourself, not from the wave that calls you."
+    },
+    {
+      "n": "VII",
+      "book": 1,
+      "book_ro": "Temelia",
+      "book_en": "The Foundation",
+      "title_ro": "Despre cumpătare",
+      "title_en": "On Temperance",
+      "maxim_ro": "Bogat nu e cel care are mult, ci cel căruia îi trebuie puțin.",
+      "maxim_en": "Rich is not the one who has much, but the one who needs little.",
+      "practice_ro": "Alege azi un singur lucru de care te-ai lipsi de obicei cu greu — o cumpărătură, o gustare, un răsfăț — și lipsește-te de el o zi. Nu ca pedeapsă, ci ca să-ți dovedești că poți.",
+      "practice_en": "Choose one thing you would usually find hard to give up — a purchase, a treat, an indulgence — and do without it for a single day. Not as punishment, but to prove to yourself that you can."
+    },
+    {
+      "n": "VIII",
+      "book": 2,
+      "book_ro": "Stăpânirea",
+      "book_en": "Mastery",
+      "title_ro": "Despre mânie",
+      "title_en": "On Anger",
+      "maxim_ro": "Cea mai bună întâmpinare a mâniei este amânarea.",
+      "maxim_en": "The best answer to anger is delay.",
+      "practice_ro": "Când simți azi că urcă mânia, nu spune nimic pe loc. Trage aer adânc și amână răspunsul cu o respirație întreagă. O singură respirație. De multe ori e tot ce-ți trebuie ca să rămâi om.",
+      "practice_en": "When you feel anger rising today, say nothing at once. Draw a deep breath and delay your answer by one whole breath. A single breath. Often it is all you need to remain human."
+    },
+    {
+      "n": "IX",
+      "book": 2,
+      "book_ro": "Stăpânirea",
+      "book_en": "Mastery",
+      "title_ro": "Despre frică și ce ne închipuim",
+      "title_en": "On Fear and the Things We Imagine",
+      "maxim_ro": "Ne chinuim mai mult cu cele închipuite decât cu cele adevărate.",
+      "maxim_en": "We are tormented more by what we imagine than by what is real.",
+      "practice_ro": "Scrie pe hârtie lucrul de care te temi cel mai tare zilele acestea. Dedesubt, scrie ce-ai face cu adevărat dacă s-ar întâmpla. Vei vedea că ai deja, în tine, începutul unui plan — și că planul alungă spaima.",
+      "practice_en": "Write down the thing you fear most these days. Beneath it, write what you would actually do if it came to pass. You will see that you already carry, within you, the beginning of a plan — and that the plan drives out the dread."
+    },
+    {
+      "n": "X",
+      "book": 2,
+      "book_ro": "Stăpânirea",
+      "book_en": "Mastery",
+      "title_ro": "Despre dorință și nesațul nostru",
+      "title_en": "On Desire and Our Endless Hunger",
+      "maxim_ro": "Sărac nu e cel care are puțin, ci cel care vrea mereu mai mult.",
+      "maxim_en": "Poor is not the one who has little, but the one who always wants more.",
+      "practice_ro": "Alege azi un lucru pe care îl ai deja și pe care de obicei nici nu-l mai bagi în seamă — sănătatea, un acoperiș, un om drag. Privește-l câteva clipe ca și cum tocmai l-ai fi primit. Asta e bogăția.",
+      "practice_en": "Choose today one thing you already possess and usually no longer even notice — your health, a roof, a person you love. Look at it for a few moments as if you had just received it. That is wealth."
+    },
+    {
+      "n": "XI",
+      "book": 2,
+      "book_ro": "Stăpânirea",
+      "book_en": "Mastery",
+      "title_ro": "Despre durere și pierdere",
+      "title_en": "On Pain and Loss",
+      "maxim_ro": "Plângem că nu mai e — dar a fost, și asta nu ne mai ia nimeni.",
+      "maxim_en": "We weep that it is gone — yet it was, and that no one can take from us.",
+      "practice_ro": "Dacă porți azi o pierdere, scrie-i celui plecat (ori celui pierdut) câteva rânduri de mulțumire pentru un lucru anume pe care ți l-a dat. Nu trebuie să le trimiți nimănui. Sunt pentru inima ta.",
+      "practice_en": "If you carry a loss today, write to the one who is gone (or to what is lost) a few lines of thanks for one particular thing they gave you. You need send them to no one. They are for your own heart."
+    },
+    {
+      "n": "XII",
+      "book": 2,
+      "book_ro": "Stăpânirea",
+      "book_en": "Mastery",
+      "title_ro": "Despre adversitate ca antrenament",
+      "title_en": "On Adversity as Training",
+      "maxim_ro": "Marea liniștită n-a făcut niciodată un marinar bun.",
+      "maxim_en": "The calm sea never made a skilled sailor.",
+      "practice_ro": "Gândește-te liniștit, două minute, la un lucru bun pe care îl ai și pe care l-ai putea pierde. Nu ca să te sperii, ci ca să-l prețuiești azi și să fii, dacă vine ziua, ceva mai puțin luat prin surprindere.",
+      "practice_en": "Think calmly, for two minutes, of one good thing you have and could lose. Not to frighten yourself, but to treasure it today — and to be, if the day should come, a little less taken by surprise."
+    },
+    {
+      "n": "XIII",
+      "book": 2,
+      "book_ro": "Stăpânirea",
+      "book_en": "Mastery",
+      "title_ro": "Despre invidie și comparație",
+      "title_en": "On Envy and Comparison",
+      "maxim_ro": "Cine se măsoară mereu cu alții n-ajunge niciodată acasă.",
+      "maxim_en": "He who is always measuring against others never arrives home.",
+      "practice_ro": "Azi, când prinzi în tine un gând de invidie, oprește-l și schimbă-l într-o întrebare: «Ce pot eu să fac cu ce am eu?» Întoarce ochiul de la viața altuia la pasul tău următor.",
+      "practice_en": "Today, when a thought of envy catches you, stop it and turn it into a question: “What can I do with what I have?” Turn your eye from another’s life to your own next step."
+    },
+    {
+      "n": "XIV",
+      "book": 2,
+      "book_ro": "Stăpânirea",
+      "book_en": "Mastery",
+      "title_ro": "Despre stăpânirea vorbei",
+      "title_en": "On the Mastery of Speech",
+      "maxim_ro": "Ascultă de două ori mai mult decât vorbești; așa ți-au fost date urechile.",
+      "maxim_en": "Listen twice as much as you speak; so were your ears given to you.",
+      "practice_ro": "Azi, într-o discuție, ascultă până la capăt fără să pregătești în minte răspunsul. Lasă o clipă de tăcere după ce celălalt termină. Apoi vorbește. Vei observa cât de mult auzi când nu te grăbești să răspunzi.",
+      "practice_en": "Today, in one conversation, listen all the way to the end without preparing your reply in your mind. Let a moment of silence fall after the other has finished. Then speak. You will notice how much you hear when you are not in a hurry to answer."
+    },
+    {
+      "n": "XV",
+      "book": 3,
+      "book_ro": "Armonia",
+      "book_en": "Harmony",
+      "title_ro": "Despre prietenie",
+      "title_en": "On Friendship",
+      "maxim_ro": "Judecă înainte de a te lega; după ce te-ai legat, încrede-te.",
+      "maxim_en": "Judge before you bind yourself; once bound, trust.",
+      "practice_ro": "Caută azi unul dintre puținii tăi oameni adevărați și fă un gest mic, fără motiv: un mesaj, un telefon, o întrebare cinstită «ce mai faci, de fapt?». Prietenia se hrănește din lucruri mici, dese.",
+      "practice_en": "Reach for one of your few true people today and make a small gesture, for no reason: a message, a call, an honest “how are you, really?” Friendship is fed by small things, often given."
+    },
+    {
+      "n": "XVI",
+      "book": 3,
+      "book_ro": "Armonia",
+      "book_en": "Harmony",
+      "title_ro": "Despre bunătate și a dărui",
+      "title_en": "On Kindness and Giving",
+      "maxim_ro": "Cine dă cu bucurie a dat deja de două ori.",
+      "maxim_en": "He who gives with joy has already given twice.",
+      "practice_ro": "Fă azi o faptă bună mică, neașteptată și fără martori — și mai ales fără s-o povestești nimănui. Lasă fapta să rămână întreagă, nestricată de nevoia de a fi văzută.",
+      "practice_en": "Do one small good deed today, unexpected and unwitnessed — and above all, tell no one of it. Let the deed remain whole, unspoiled by the need to be seen."
+    },
+    {
+      "n": "XVII",
+      "book": 3,
+      "book_ro": "Armonia",
+      "book_en": "Harmony",
+      "title_ro": "Despre muncă și rostul ei",
+      "title_en": "On Work and Its Meaning",
+      "maxim_ro": "A fi ocupat nu e totuna cu a fi de folos.",
+      "maxim_en": "To be busy is not the same as to be of use.",
+      "practice_ro": "Înainte de a începe ziua de lucru, alege o singură treabă care, dacă o duci la capăt, ar face ziua să conteze. Pune-o prima. Restul e adaos; aceea e ziua.",
+      "practice_en": "Before the working day begins, choose the one task that, if carried to its end, would make the day matter. Put it first. The rest is addition; that is the day."
+    },
+    {
+      "n": "XVIII",
+      "book": 3,
+      "book_ro": "Armonia",
+      "book_en": "Harmony",
+      "title_ro": "Despre trup și grija pentru el",
+      "title_en": "On the Body and Its Care",
+      "maxim_ro": "Îngrijește-ți trupul cât să-ți slujească, nu atât cât să te slujești tu lui.",
+      "maxim_en": "Tend your body enough to serve you, not so much that you serve it.",
+      "practice_ro": "Fă azi un singur lucru bun pentru trupul tău, fără vanitate: o plimbare, o masă mai curată, un somn mai devreme. Întreabă-te «ce i-ar prinde bine slujitorului meu?» — și dă-i-o.",
+      "practice_en": "Do one good thing for your body today, without vanity: a walk, a cleaner meal, an earlier sleep. Ask yourself, “What would serve my servant well?” — and give it."
+    },
+    {
+      "n": "XIX",
+      "book": 3,
+      "book_ro": "Armonia",
+      "book_en": "Harmony",
+      "title_ro": "Despre singurătate și mulțime",
+      "title_en": "On Solitude and the Crowd",
+      "maxim_ro": "Cu cine te însoțești, în aceea te prefaci.",
+      "maxim_en": "With whomever you keep company, into that you turn.",
+      "practice_ro": "Dă-ți azi o jumătate de oră singur, ales, nu nimerit — o plimbare fără telefon, o cafea în tăcere. Stai cu tine fără să fugi. Vezi ce gânduri ies la suprafață când le faci, în sfârșit, loc.",
+      "practice_en": "Give yourself half an hour alone today — chosen, not stumbled into: a walk without a phone, a coffee in silence. Sit with yourself without fleeing. See what thoughts rise to the surface when you finally make room for them."
+    },
+    {
+      "n": "XX",
+      "book": 3,
+      "book_ro": "Armonia",
+      "book_en": "Harmony",
+      "title_ro": "Despre moarte ca sfătuitoare",
+      "title_en": "On Death as a Counselor",
+      "maxim_ro": "Adu-ți aminte că vei muri — și vei ști, dintr-odată, cum să trăiești.",
+      "maxim_en": "Remember that you will die — and you will know, at once, how to live.",
+      "practice_ro": "Întreabă-te azi, o singură dată, cinstit: «Dacă aceasta ar fi una dintre ultimele mele zile, ce-aș face altfel chiar acum?» Apoi fă măcar un lucru din răspuns. Nu mâine. Azi.",
+      "practice_en": "Ask yourself today, just once, and honestly: “If this were among my last days, what would I do differently, right now?” Then do at least one thing from your answer. Not tomorrow. Today."
+    },
+    {
+      "n": "XXI",
+      "book": 3,
+      "book_ro": "Armonia",
+      "book_en": "Harmony",
+      "title_ro": "Despre armonie — forma ta cea mai bună",
+      "title_en": "On Harmony — Your Finest Form",
+      "maxim_ro": "Forma ta cea mai bună e armonia: când gândul, vorba și fapta cântă, în sfârșit, aceeași notă.",
+      "maxim_en": "Your finest form is harmony: when thought, word, and deed sound, at last, the same note.",
+      "practice_ro": "Alege dintre toate cele douăzeci și una de scrisori o singură practică — cea de care sufletul tău are azi cea mai mare nevoie — și fă-o din nou. Apoi mâine. Armonia nu se citește; se trăiește, o zi după alta.",
+      "practice_en": "Choose from all twenty-one letters a single practice — the one your soul most needs today — and do it again. Then tomorrow. Harmony is not read; it is lived, one day after another."
+    }
+  ],
+  "situations": [
+    {
+      "key": "impr",
+      "ro": "Sunt împrăștiat, nu mă pot aduna",
+      "en": "Scattered, I can't focus",
+      "n": "I"
+    },
+    {
+      "key": "timp",
+      "ro": "Simt că nu am timp",
+      "en": "I feel I have no time",
+      "n": "II"
+    },
+    {
+      "key": "clipa",
+      "ro": "Trăiesc în trecut sau în viitor",
+      "en": "I'm stuck in past or future",
+      "n": "III"
+    },
+    {
+      "key": "control",
+      "ro": "Mă frământ pentru ce nu pot schimba",
+      "en": "I worry about what I can't change",
+      "n": "IV"
+    },
+    {
+      "key": "manie",
+      "ro": "Sunt furios",
+      "en": "I'm angry",
+      "n": "VIII"
+    },
+    {
+      "key": "frica",
+      "ro": "Mi-e frică",
+      "en": "I'm afraid",
+      "n": "IX"
+    },
+    {
+      "key": "dorinta",
+      "ro": "Vreau mereu mai mult",
+      "en": "I always want more",
+      "n": "X"
+    },
+    {
+      "key": "pierdere",
+      "ro": "Am pierdut pe cineva drag",
+      "en": "I've lost someone dear",
+      "n": "XI"
+    },
+    {
+      "key": "necaz",
+      "ro": "Trec printr-un necaz",
+      "en": "I'm going through hardship",
+      "n": "XII"
+    },
+    {
+      "key": "invidie",
+      "ro": "Mă compar cu alții",
+      "en": "I compare myself to others",
+      "n": "XIII"
+    },
+    {
+      "key": "singur",
+      "ro": "Mă simt singur",
+      "en": "I feel alone",
+      "n": "XIX"
+    },
+    {
+      "key": "rost",
+      "ro": "Munca mea pare fără rost",
+      "en": "My work feels pointless",
+      "n": "XVII"
+    },
+    {
+      "key": "armonie",
+      "ro": "Vreau echilibru",
+      "en": "I want balance",
+      "n": "XXI"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F4ECDD" />
+
+    <title>ARMONIA — Soluții filozofice pentru viața de zi cu zi</title>
+    <meta
+      name="description"
+      content="ARMONIA / HARMONY de Alin-Dragoș: 21 de scrisori scurte, fiecare cu o practică și un aforism. Soluții filozofice practice pentru viața de zi cu zi."
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="ARMONIA" />
+    <meta property="og:title" content="ARMONIA — Soluții filozofice pentru viața de zi cu zi" />
+    <meta property="og:description" content="21 de scrisori scurte, fiecare cu o practică și un aforism. O experiență care demonstrează ce promite cartea: armonia." />
+    <meta property="og:type" content="book" />
+    <meta property="og:image" content="./og-image.svg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Structured data: Book -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Book",
+        "name": "ARMONIA",
+        "alternateName": "HARMONY",
+        "author": { "@type": "Person", "name": "Alin-Dragoș" },
+        "inLanguage": ["ro", "en"],
+        "bookFormat": ["https://schema.org/Paperback", "https://schema.org/EBook"],
+        "numberOfPages": 21,
+        "description": "21 de scrisori scurte cu soluții filozofice practice pentru viața de zi cu zi.",
+        "publisher": { "@type": "Organization", "name": "Focul care cunoaște" }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Decode the SPA redirect from 404.html (GitHub Pages deep links) -->
+    <script>
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

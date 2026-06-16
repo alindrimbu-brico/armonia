@@ -1,0 +1,40 @@
+:root {
+  /* Base (parchment & espresso & gold) — continuity with the book */
+  --paper: #f4ecdd;
+  --paper-light: #f7f0e1;
+  --paper-deep: #ece0c9;
+  --panel: #faf6ef;
+  --ink: #2b2420;
+  --ink-soft: #5a4a3a;
+  --brown: #8a5a2b;
+  --gold: #b08a52;
+  --gold-deep: #a9772f;
+
+  /* Joy & life accents — used in balance (harmony), none dominant */
+  --marigold: #e8a02d;
+  --terracotta: #d2683f;
+  --sage: #7e8c53;
+  --lagoon: #3f8c8a;
+  --plum: #8a4f6d;
+  --sky: #6e86c4;
+
+  /* Per-book chromatic "movements" */
+  --book-1-a: var(--sage);
+  --book-1-b: var(--gold);
+  --book-2-a: var(--terracotta);
+  --book-2-b: var(--plum);
+  --book-3-a: var(--lagoon);
+  --book-3-b: var(--marigold);
+}
+
+/* Fine paper grain, generated — no raster image. */
+.paper-grain::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.5;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+}
