@@ -3,12 +3,14 @@ import { Link } from 'react-router-dom';
 import { Emblem } from './Emblem';
 import { LangToggle } from './LangToggle';
 import { SoundToggle } from './SoundToggle';
+import { MobileMenu } from './MobileMenu';
 import { useLang } from '../i18n/LangContext';
 import { brand, pick } from '../data/content';
 
 export function Header() {
   const { lang, t } = useLang();
   const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -52,7 +54,16 @@ export function Header() {
 
         <div className="flex items-center gap-2">
           <SoundToggle />
-          <LangToggle />
+          {/* Language toggle stays visible on desktop; on mobile it lives inside the menu */}
+          <div className="hidden md:block">
+            <LangToggle />
+          </div>
+          <MobileMenu
+            open={menuOpen}
+            onOpen={() => setMenuOpen(true)}
+            onClose={() => setMenuOpen(false)}
+            nav={nav}
+          />
         </div>
       </div>
     </header>
