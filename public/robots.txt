@@ -1,0 +1,52 @@
+# yourfinestform.com — ARMONIA
+# Motoarele de căutare: intrare liberă peste tot.
+User-agent: *
+Allow: /
+
+Sitemap: https://yourfinestform.com/sitemap.xml
+
+# ---------------------------------------------------------------
+# Roboți care strâng text pentru ANTRENAREA modelelor AI.
+# Le cerem să nu folosească textele cărții.
+# Dacă te răzgândești, șterge blocul de mai jos — atât.
+# ---------------------------------------------------------------
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+# ---------------------------------------------------------------
+# Roboți care citesc pagina ca să o CITEZE cu link, pe loc,
+# când cineva întreabă un asistent AI. Ăștia sunt bineveniți:
+# e publicitate gratuită pentru carte.
+# ---------------------------------------------------------------
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
