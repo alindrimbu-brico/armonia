@@ -86,10 +86,10 @@ export function Footer() {
 
         <div className="gold-rule mb-10" />
 
-        <div className="flex flex-col items-center gap-6 text-center sm:flex-row sm:justify-between sm:text-left">
-          <div className="flex items-center gap-3">
+        <div className="flex flex-col items-center justify-center gap-6 text-center">
+          <div className="flex flex-col items-center gap-2 text-center">
             <Emblem size={44} title={pick(brand, 'title', lang)} />
-            <div>
+            <div className="text-center">
               <p className="font-display text-lg font-semibold text-ink">{pick(brand, 'title', lang)}</p>
               <p className="text-xs uppercase tracking-[0.2em] text-gold-deep">
                 {pick(brand, 'imprint', lang)}
@@ -97,7 +97,7 @@ export function Footer() {
             </div>
           </div>
 
-          <nav className="flex flex-wrap justify-center gap-x-5 gap-y-2" aria-label={t('Subsol', 'Footer')}>
+          <nav className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-center" aria-label={t('Subsol', 'Footer')}>
             {nav.map((item) => (
               <a key={item.href} href={item.href} className="text-sm text-ink-soft hover:text-gold-deep">
                 {item.label}
